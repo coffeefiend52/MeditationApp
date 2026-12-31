@@ -1,7 +1,5 @@
 # Meditation App
 
-Currently online at: https://meditate-app-js.herokuapp.com/
-
 ## Overview
 
 This Meditation App is a web application for users to record meditation sessions, journal their thoughts, and track progress over time. Users can meditate using a built-in timer, and after each session, they are prompted to make a journal entry about their experience or thoughts. These journal entries and meditation records are stored for viewing in a calendar format, allowing users to see how often and how long they meditate and review past journal entries.
